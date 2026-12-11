@@ -70,6 +70,7 @@
 
 ## 📧 Email Marketing & CRM
 
+- [FairValid MCP](https://fairvalid.com/help/mcp) — Connects AI assistants to email verification and FairMatch contact search; requires a FairValid account.
 - [Mailchimp](https://mailchimp.com) — AI-assisted campaigns, audience segmentation, and send-time optimization.
 - [Brevo](https://www.brevo.com) — Affordable email and SMS marketing with AI writing assistance.
 - [HubSpot](https://www.hubspot.com) — Free CRM with AI email writing, call logging, and deal summaries; scales into full marketing automation.
