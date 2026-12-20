@@ -88,6 +88,7 @@
 ## 🗣️ Meetings & Productivity
 
 - [Otter.ai](https://otter.ai) — Transcribes meetings into summaries with action items. Hours back every week.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 - [Fireflies.ai](https://fireflies.ai) — AI notetaker that joins your calls and logs notes straight to your CRM.
 - [Notion AI](https://www.notion.so) — Writing, summaries, and Q&A inside your Notion workspace.
 - [Grammarly](https://www.grammarly.com) — AI writing polish for emails, proposals, and posts.
