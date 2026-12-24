@@ -25,6 +25,7 @@
 - [Claude](https://claude.ai) — Excellent for long documents, careful writing, and analysis.
 - [Gemini](https://gemini.google.com) — Google's assistant; a natural fit if your team lives in Google Workspace.
 - [Microsoft Copilot](https://copilot.microsoft.com) — AI built into Microsoft 365 and Windows workflows.
+- [Seb AI](https://sebaioffical.lovable.app) — Free AI chat, no sign-up, with API, tools and reasoning. Free S1 Mini, S1, S1 Pro, S2 Coder and S3; premium S4 and S4.1. Trained by Seb AI Inc. (URL spelling intentional)
 - [Perplexity](https://www.perplexity.ai) — Research assistant that answers with cited sources, so you can verify everything.
 
 ## ✍️ Marketing Content & Copy
