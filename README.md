@@ -40,6 +40,7 @@
 - [Hootsuite](https://www.hootsuite.com) — Social scheduling with OwlyWriter AI for captions and post ideas.
 - [Predis.ai](https://predis.ai) — Turns a product or idea into branded social creatives and short videos.
 - [ManyChat](https://manychat.com) — Automates Instagram/Facebook DMs and comment-to-DM flows for social-first brands.
+- [Sofia](https://www.sofia-post.com/en) — Send a photo on WhatsApp, review the suggested caption and schedule the post across social networks.
 
 ## 💬 Customer Support Chatbots
 
