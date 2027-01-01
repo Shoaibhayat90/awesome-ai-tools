@@ -74,6 +74,7 @@
 - [Brevo](https://www.brevo.com) — Affordable email and SMS marketing with AI writing assistance.
 - [HubSpot](https://www.hubspot.com) — Free CRM with AI email writing, call logging, and deal summaries; scales into full marketing automation.
 - [Salesforce Agentforce](https://www.salesforce.com) — AI agents for sales and service, for teams outgrowing starter CRMs.
+- [Leadsets](https://www.leadsets.ai/) — Finds B2B prospects and enriches and verifies contact data for use in an AI assistant or CRM.
 
 ## 🔍 SEO & Visibility
 
