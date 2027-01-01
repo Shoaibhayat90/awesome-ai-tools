@@ -49,6 +49,7 @@
 - [Freshdesk](https://www.freshworks.com) — AI-assisted ticket management tied to a self-service knowledge base.
 - [Zoho SalesIQ](https://www.zoho.com/salesiq/) — Customizable live chat with AI, ideal if you already use Zoho.
 - [Chatbase](https://www.chatbase.co) — Train a Q&A bot on your own documents for a single site — fast and affordable.
+- [QuatroChat](https://quatrochat.com) — Free live chat widget and shared team inbox for online stores, with optional AI replies.
 
 ## 📞 AI Phone Answering
 
