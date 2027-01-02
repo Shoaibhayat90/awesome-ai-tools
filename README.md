@@ -96,6 +96,7 @@
 
 - [Canva](https://www.canva.com) — Drag-and-drop design with a full AI studio. The non-designer's design team.
 - [Midjourney](https://www.midjourney.com) — High-quality AI image generation for brand visuals and ads.
+- [GenPlenty](https://genplenty.com/) — Turn a product photo into a short ad by describing how the camera should move.
 - [ElevenLabs](https://elevenlabs.io) — Lifelike AI voiceovers for videos, ads, and phone systems.
 
 ## 🏪 E-commerce & Websites
